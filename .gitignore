@@ -1,0 +1,17 @@
+# Ada build artifacts
+ada_source/obj/
+*.ali
+*.o
+
+# Rust build artifacts
+rust_target/target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp

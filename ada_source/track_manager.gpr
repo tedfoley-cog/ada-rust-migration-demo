@@ -1,0 +1,20 @@
+--  GNAT project file for the Track Management Subsystem
+--  Ada 95 compatible; compiles with GNAT 10+
+
+project Track_Manager is
+
+   for Source_Dirs use ("core", "comms", "navigation", "utils");
+   for Object_Dir use "obj";
+   for Main use ();
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat95",      --  Enforce Ada 95 compatibility
+         "-gnatwa",      --  Enable all warnings
+         "-gnatwe",      --  Treat warnings as errors
+         "-gnato",       --  Enable numeric overflow checks
+         "-gnatVa",      --  Enable all validity checks
+         "-O2");         --  Optimize
+   end Compiler;
+
+end Track_Manager;

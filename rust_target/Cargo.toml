@@ -1,0 +1,11 @@
+[package]
+name = "track_manager"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port of the Ada Track Management Subsystem"
+license = "MIT"
+
+[dependencies]
+
+[dev-dependencies]
+approx = "0.5"
