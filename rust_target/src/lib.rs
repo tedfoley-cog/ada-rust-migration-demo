@@ -1,17 +1,14 @@
 // Track Management Subsystem — Rust target crate
 //
-// This crate is intentionally empty. During the live demo, Devin
-// reads the Ada source in `ada_source/` and populates these modules
-// with idiomatic Rust equivalents.
-//
-// Expected modules after migration:
-//   mod track_types;
-//   mod track_store;
-//   mod track_correlator;
-//   mod kalman_filter;
-//   mod coordinate_types;
-//   mod coordinate_transform;
-//   mod message_types;
-//   mod message_encoder;
-//   mod math_utils;
-//   mod logger;
+// Migrated from Ada 95 source in `ada_source/` to idiomatic Rust.
+
+pub mod track_types;
+pub mod coordinate_types;
+pub mod coordinate_transform;
+pub mod math_utils;
+pub mod logger;
+pub mod track_store;
+pub mod track_correlator;
+pub mod kalman_filter;
+pub mod message_types;
+pub mod message_encoder;

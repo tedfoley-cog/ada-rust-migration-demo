@@ -1,108 +1,108 @@
 {
-  "status": "idle",
+  "status": "complete",
   "modules": [
     {
       "name": "track_types",
       "ada_file": "core/track_types.ads",
       "rust_file": "src/track_types.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 68,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 0
+      "lines_rust": 197,
+      "tests_pass": 8,
+      "tests_total": 8
     },
     {
       "name": "track_store",
       "ada_file": "core/track_store.ads + .adb",
       "rust_file": "src/track_store.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 128,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 4
+      "lines_rust": 174,
+      "tests_pass": 8,
+      "tests_total": 8
     },
     {
       "name": "track_correlator",
       "ada_file": "core/track_correlator.ads + .adb",
       "rust_file": "src/track_correlator.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 112,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 3
+      "lines_rust": 155,
+      "tests_pass": 6,
+      "tests_total": 6
     },
     {
       "name": "kalman_filter",
       "ada_file": "core/kalman_filter.ads + .adb",
       "rust_file": "src/kalman_filter.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 152,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 5
+      "lines_rust": 187,
+      "tests_pass": 9,
+      "tests_total": 9
     },
     {
       "name": "coordinate_types",
       "ada_file": "navigation/coordinate_types.ads",
       "rust_file": "src/coordinate_types.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 48,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 0
+      "lines_rust": 132,
+      "tests_pass": 6,
+      "tests_total": 6
     },
     {
       "name": "coordinate_transform",
       "ada_file": "navigation/coordinate_transform.ads + .adb",
       "rust_file": "src/coordinate_transform.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 96,
-      "lines_rust": 0,
-      "tests_pass": 0,
+      "lines_rust": 136,
+      "tests_pass": 6,
       "tests_total": 6
     },
     {
       "name": "message_types",
       "ada_file": "comms/message_types.ads",
       "rust_file": "src/message_types.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 52,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 0
+      "lines_rust": 135,
+      "tests_pass": 6,
+      "tests_total": 6
     },
     {
       "name": "message_encoder",
       "ada_file": "comms/message_encoder.ads + .adb",
       "rust_file": "src/message_encoder.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 104,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 4
+      "lines_rust": 165,
+      "tests_pass": 12,
+      "tests_total": 12
     },
     {
       "name": "math_utils",
       "ada_file": "utils/math_utils.ads + .adb",
       "rust_file": "src/math_utils.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 108,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 5
+      "lines_rust": 139,
+      "tests_pass": 14,
+      "tests_total": 14
     },
     {
       "name": "logger",
       "ada_file": "utils/logger.ads + .adb",
       "rust_file": "src/logger.rs",
-      "status": "pending",
+      "status": "done",
       "lines_ada": 44,
-      "lines_rust": 0,
-      "tests_pass": 0,
-      "tests_total": 2
+      "lines_rust": 85,
+      "tests_pass": 4,
+      "tests_total": 4
     }
   ],
   "total_lines_ada": 912,
-  "total_lines_rust": 0,
-  "migration_percent": 0
+  "total_lines_rust": 1505,
+  "migration_percent": 100
 }
