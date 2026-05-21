@@ -144,11 +144,12 @@ flowchart TD
   PROMPT[Prompt Devin to Migrate]
   ANALYZE[Read Ada Packages]
   MAP[Map Types and Dependencies]
+  CHARTEST[Write Characterization Tests]
   MIGRATE[Generate Idiomatic Rust]
   BUILD[Run cargo build]
   DECIDE{Build Passes?}
   FIX[Fix Compiler Errors]
-  TEST[Write and Run cargo test]
+  TEST[Run cargo test]
   TRESULT{Tests Pass?}
   DASHBOARD[Live Migration Dashboard]
   PR[Open Pull Request]
@@ -157,7 +158,8 @@ flowchart TD
   REPO --> PROMPT
   PROMPT --> ANALYZE
   ANALYZE --> MAP
-  MAP --> MIGRATE
+  MAP --> CHARTEST
+  CHARTEST --> MIGRATE
   MIGRATE --> BUILD
   BUILD --> DECIDE
   DECIDE -- Yes --> TEST
@@ -169,6 +171,7 @@ flowchart TD
   PR --> REVIEW
 
   ANALYZE -.-> DASHBOARD
+  CHARTEST -.-> DASHBOARD
   MIGRATE -.-> DASHBOARD
   BUILD -.-> DASHBOARD
   TEST -.-> DASHBOARD
@@ -180,6 +183,7 @@ flowchart TD
   classDef decision   fill:#fef9c3,stroke:#eab308,stroke-width:2px,color:#713f12
   classDef fixNode    fill:#fee2e2,stroke:#ef4444,stroke-width:2px,color:#7f1d1d
   classDef testNode   fill:#f0fdf4,stroke:#22c55e,stroke-width:2px,color:#14532d
+  classDef charNode   fill:#ecfdf5,stroke:#10b981,stroke-width:2px,color:#065f46
   classDef dashNode   fill:#fef3c7,stroke:#f59e0b,stroke-width:2px,color:#78350f
   classDef prNode     fill:#f3e8ff,stroke:#a855f7,stroke-width:2px,color:#581c87
   classDef reviewNode fill:#e0e7ff,stroke:#818cf8,stroke-width:2px,color:#3730a3
@@ -191,6 +195,7 @@ flowchart TD
   class DECIDE,TRESULT decision
   class FIX fixNode
   class TEST testNode
+  class CHARTEST charNode
   class DASHBOARD dashNode
   class PR prNode
   class REVIEW reviewNode
@@ -207,6 +212,7 @@ flowchart TD
       <span class="legend-item"><span class="legend-swatch" style="background:#f0f9ff;border:2px solid #0ea5e9;"></span> Devin Build</span>
       <span class="legend-item"><span class="legend-swatch" style="background:#fef9c3;border:2px solid #eab308;"></span> Decision Gate</span>
       <span class="legend-item"><span class="legend-swatch" style="background:#fee2e2;border:2px solid #ef4444;"></span> Error Handling</span>
+      <span class="legend-item"><span class="legend-swatch" style="background:#ecfdf5;border:2px solid #10b981;"></span> Characterization Tests</span>
       <span class="legend-item"><span class="legend-swatch" style="background:#f0fdf4;border:2px solid #22c55e;"></span> Testing</span>
       <span class="legend-item"><span class="legend-swatch" style="background:#fef3c7;border:2px solid #f59e0b;"></span> Dashboard (side channel)</span>
       <span class="legend-item"><span class="legend-swatch" style="background:#f3e8ff;border:2px solid #a855f7;"></span> Deliverable</span>
